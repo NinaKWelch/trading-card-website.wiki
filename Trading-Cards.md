@@ -65,7 +65,7 @@ This is why it is important that you **do not have** any `width` or `height` dec
 
 When you are ready to start, scroll down to the part of the document with `#card-100` selector (see below). Add your styles **only** there. 
 
-IMPORTANT: **Do not add or remove any selectors**, just leave it empty, if you have no declarations to add. 
+IMPORTANT: **Do not add or remove any selectors**, just leave the declaration block empty, if you have nothing to add. 
 
 ```
 #card-100.card {
