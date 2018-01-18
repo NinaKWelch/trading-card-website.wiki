@@ -63,7 +63,7 @@ If you adjust the size of your browser window, you will notice that the size of 
 
 This is why it is important that you **do not have** any `width` or `height` declarations in the styles here. So leave those out completely.
 
-When you are ready to start, scroll down to this part of the CSS document and add your styles **only** there:
+When you are ready to start, scroll down to the part of the document with `#card-100` selector (see below). Add your styles **only** there. 
 
 IMPORTANT: **Do not add or remove any selectors**, just leave it empty, if you have no declarations to add. 
 
