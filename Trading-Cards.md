@@ -63,8 +63,9 @@ If you adjust the size of your browser window, you will notice that the size of 
 
 This is why it is important that you **do not have** any `width` or `height` declarations in the styles here. So leave those out completely.
 
-Only add styles to this part of the CSS document:
+When you are ready to start, scroll down to this part of the CSS document and add your styles **only** there:
 
+IMPORTANT: **Do not add or remove any selectors**, just leave it empty, if you have no declarations to add. 
 
 ```
 #card-100.card {
@@ -116,7 +117,7 @@ use this class */
 
 ```
 
-IMPORTANT: **Do not add or remove any selectors**, just leave it empty, if you have no declarations to add. 
+
 
 You may have to repeat some declarations. For example, if you have the same border style in 2 or 3 places, there is no separate class for that, so you just have to add it to each selector separately.
 
