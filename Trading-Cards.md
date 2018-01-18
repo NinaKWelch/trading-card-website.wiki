@@ -13,6 +13,7 @@
 
 Access the card template form [Codepen](https://getbootstrap.com/docs/4.0/components/card/) or [Github](https://github.com/NinaKWelch/trading-card-template) and Fork it. The template contains HTML & CSS documents.
 
+
 ### Step 2
 
 Transfer the card content to this section of the HTML document: 
@@ -51,16 +52,18 @@ Other cards may have a **link at the bottom**, so there is an option for that to
 
 Please **do not make any other changes** to the HTML document. If in doubt, just [ask for advice](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
 
+
 ### Step 3
 
 Before your add any styles, the card will look something like this:
 
-![](http://res.cloudinary.com/ninaw/image/upload/v1516246631/wiki_cards_3_kuvzzp.
-Start adding the style declarations to the CSS selectors in this section of the document:png)
+![](http://res.cloudinary.com/ninaw/image/upload/v1516246631/wiki_cards_3_kuvzzp.png)
 
 If you adjust the size of your browser window, you will notice that the size of the card will change too. 
 
-This is why it is important that you **do not have** any `width` or `height` declarations in the styles here. So leave those out when you transfer your style declarations here:   
+This is why it is important that you **do not have** any `width` or `height` declarations in the styles here. So leave those out completely.
+
+Only add styles to this part of the CSS document:
 
 
 ```
@@ -113,8 +116,13 @@ use this class */
 
 ```
 
-### Things to remember:
-Do not add or remove any selectors, just leave it empty, if you have no styles to add. 
+IMPORTANT: **Do not add or remove any selectors**, just leave it empty, if you have no declarations to add. 
+
+You may have to repeat some declarations. For example, if you have the same border style in 2 or 3 places, there is no separate class for that, so you just have to add it to each selector separately.
+
+You will most likely have to add `padding`, `margins`, `font-size` and `line-height` properties, because some [default CSS values for HTML elements](https://www.w3schools.com/cssref/css_default_values.asp) have been removed  - I have added empty declaration to places where this is most likely.
 
 
 ### Step 4
+
+Once you are happy with how the card looks, post a link to it to the [Forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
