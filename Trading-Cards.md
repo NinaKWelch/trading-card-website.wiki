@@ -8,7 +8,7 @@
 
 ***
 
-**Just follow these easy steps to make a card [responsive](https://www.w3schools.com/html/html_responsive.asp) and ready for the website.**
+**Just follow these 4 easy steps to make a card [responsive](https://www.w3schools.com/html/html_responsive.asp) and ready for the website.**
 
 
 ### Step 1
