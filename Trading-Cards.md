@@ -39,21 +39,28 @@ Transfer the card content to this section of the HTML document:
 </div><!-- /.card -->
 ```
 
-Don't forget to link your image
+Remember to replace the placeholder image and alt tag with your own. 
 
-Some cards may have a **second line in the title**, so there is an option for that. If not, just remove this bit:
+Some cards may have a **second line in the title**, so there is an option for that. If there is no second title, just remove this bit:
 
 `<!-- leave br and small classes, if you have a second line in the card title, if not, remove them --><br><small class="second-title"></small><!---->`
 
-Other cards may have a link at the bottom, so there is an option for that too. If not, remove this bit:
+Other cards may have a **link at the bottom**, so there is an option for that too. If there is no link, remove this bit:
 
 `<!----><p class="card-link"><a href="#">Link</a></p><!-- if you have a link in your card, add it here, if not, remove this line -->`
 
-Please do not make any other changes to the HTML document. If in doubt, just [ask for advice](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
+Please **do not make any other changes** to the HTML document. If in doubt, just [ask for advice](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
 
 ### Step 3
 
-Start adding the style declarations to the CSS selectors in this section of the document:
+Before your add any styles, the card will look something like this:
+
+![](http://res.cloudinary.com/ninaw/image/upload/v1516246631/wiki_cards_3_kuvzzp.
+Start adding the style declarations to the CSS selectors in this section of the document:png)
+
+If you adjust the size of your browser window, you will notice that the size of the card will change too. 
+
+This is why it is important that you **do not have** any `width` or `height` declarations in the styles here. So leave those out when you transfer your style declarations here:   
 
 
 ```
@@ -102,8 +109,11 @@ use this class */
 #card-100 .card-link {
  display: none;
 }
+
+
 ```
 
+### Things to remember:
 Do not add or remove any selectors, just leave it empty, if you have no styles to add. 
 
 
