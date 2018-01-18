@@ -1,6 +1,6 @@
 # Guide to transferring your card design to the card template
 
-**All cards in this project need to have the same HTML elements and CSS selectors. This way cards can easily be switched from one style to another just by clicking on them.**
+**All cards in this project need to have the same HTML elements and CSS selectors. This way cards can easily be switched from one style to another by clicking on them.**
 
 ***  
 
@@ -10,6 +10,7 @@
 
 **Just follow these 4 easy steps to make a card [responsive](https://www.w3schools.com/html/html_responsive.asp) and ready for the website.**
 
+NOTE! If you are kindly doing someone else's card, first reply to their post in the [Forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110) by saying something like > I'm doing this card! so everyone knows and no two people are doing the same job! Once the card is ready to go, add another reply with a link to the new card.
 
 ### Step 1
 
