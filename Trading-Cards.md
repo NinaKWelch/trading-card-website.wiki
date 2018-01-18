@@ -121,9 +121,11 @@ use this class */
 
 You may have to repeat some declarations. For example, if you have the same border style in 2 or 3 places, there is no separate class for that, so you just have to add it to each selector separately.
 
-You will most likely have to add `padding`, `margins`, `font-size` and `line-height` properties, because some [default CSS values for HTML elements](https://www.w3schools.com/cssref/css_default_values.asp) have been removed  - I have added empty declaration to places where this is most likely.
+You will most likely have to add `padding`, `margins`, `font-size` and `line-height` properties, because some [default CSS values for HTML elements](https://www.w3schools.com/cssref/css_default_values.asp) have been removed.
+
+For guidance, I have added empty declaration to places where this is most likely.
 
 
 ### Step 4
 
-Once you are happy with how the card looks, post a link to it to the [Forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
+Once you are happy with how the card looks, post a link to it to [here](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
