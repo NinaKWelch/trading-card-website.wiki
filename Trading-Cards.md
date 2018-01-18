@@ -130,4 +130,4 @@ For guidance, I have added empty declaration to places where this is most likely
 
 ### Step 4
 
-Once you are happy with how the card looks, post a link to it to [here](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110). Hunky-dory!
+Once you are happy with how the card looks, post a link to it to the [Forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110). Hunky-dory!
