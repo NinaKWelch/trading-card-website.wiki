@@ -1,6 +1,6 @@
 # Guide to transferring your card design to the card template
 
-**All cards in this project need to have the same HTML elements and CSS selectors. This way cards can easily be switched from one style to another.**
+**All cards in this project need to have the same HTML elements and CSS selectors. This way cards can easily be switched from one style to another just by clicking on them.**
 
 ***  
 
