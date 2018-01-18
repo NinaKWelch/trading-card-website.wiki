@@ -11,14 +11,100 @@
 
 ### Step 1
 
-Copy the HTML and CSS templates form [Codepen](https://getbootstrap.com/docs/4.0/components/card/) or [Github](https://github.com/NinaKWelch/trading-card-template)
+Access the card template form [Codepen](https://getbootstrap.com/docs/4.0/components/card/) or [Github](https://github.com/NinaKWelch/trading-card-template) and Fork it. The template contains HTML & CSS documents.
 
 ### Step 2
 
+Transfer the card content to this section of the HTML document: 
 
+
+```
+<!-- Add your card content here-->
+  <h2 class="card-title">Card title<!-- leave br and small classes, if you have a second line in the card title, if not, remove them --><br><small class="second-title"></small><!----></h2>
+    <img class="card-img" src="http://placehold.it/700x500" alt="Card image cap">
+    <div  class="card-body">
+      <h3 class="card-subtitle">Your interesting fact goes here!</h3>
+      <ul class="card-list-group">
+        <li><span class="card-list-group-item">Scientific Name</span>: Perspiciatis</li>
+        <li><span class="card-list-group-item">Average Lenght</span>: Quos quisquam</li>
+        <li><span class="card-list-group-item">Average Lifespan</span>: Vero vel quam</li>
+        <li><span class="card-list-group-item">Habitat</span>: Temporibus necessitatibus</li>
+      </ul>
+      <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque earum nostrum suscipit 
+       ducimus nihil provident, perferendis rem illo, voluptate atque, sit eius in voluptates.</p>
+      <p class="card-link"><a href="#">Link</a></p><!-- if you have a link in your card, add it here, if not
+        remove this line -->
+    </div><!-- /.card-body -->
+  </a><!-- /.card-switch -->
+</div><!-- /.card -->
+```
+
+Don't forget to link your image
+
+Some cards may have a **second line in the title**, so there is an option for that. If not, just remove this bit:
+
+`<!-- leave br and small classes, if you have a second line in the card title, if not, remove them --><br><small class="second-title"></small><!---->`
+
+Other cards may have a link at the bottom, so there is an option for that too. If not, remove this bit:
+
+`<!----><p class="card-link"><a href="#">Link</a></p><!-- if you have a link in your card, add it here, if not, remove this line -->`
+
+Please do not make any other changes to the HTML document. If in doubt, just [ask for advice](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110).
 
 ### Step 3
 
+Start adding the style declarations to the CSS selectors in this section of the document:
+
+
+```
+#card-100.card {
+  font-family: ;
+}
+
+#card-100 .card-title {
+  padding: ;
+  font-size: ;
+}
+
+/* if you have a second line on the card title,
+use this class */
+#card-100 .second-title {
+
+}
+
+#card-100 img.card-img {
+
+}
+
+#card-100 .card-body {
+  padding: ;
+  font-size: ;
+  line-height: ;
+}
+
+#card-100 .card-subtitle {
+  font-size: ;
+}
+
+#card-100 .card-list-group {
+  padding: ;
+}
+
+#card-100 .card-list-group span {
+
+}
+
+#card-100 .card-text {
+  
+}
+
+/* If you have a link in your card, add the styles here. If you don't have a link, leave it as it is */
+#card-100 .card-link {
+ display: none;
+}
+```
+
+Do not add or remove any selectors, just leave it empty, if you have no styles to add. 
 
 
 ### Step 4
