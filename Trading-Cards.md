@@ -2,7 +2,7 @@
 
 **All cards in this project need to have the same HTML elements and CSS selectors. This way cards can easily be switched from one style to another.**
   
-![](http://res.cloudinary.com/ninaw/image/upload/v1516230787/wiki_cards_1_iigcud.png)![](http://res.cloudinary.com/ninaw/image/upload/v1516230785/wiki_cards_2_obywen.png)
+![](http://res.cloudinary.com/ninaw/image/upload/v1516249718/wiki_cards_1_zvtj9q.png)![](http://res.cloudinary.com/ninaw/image/upload/v1516249721/wiki_cards_2_dxzxho.png)
 
 ***
 
