@@ -123,7 +123,7 @@ You may have to repeat some declarations. For example, if you have the same bord
 
 You will most likely have to add `padding`, `margins`, `font-size` and `line-height` properties, because some [default CSS values for HTML elements](https://www.w3schools.com/cssref/css_default_values.asp) have been removed.
 
-For guidance, I have added empty declaration to places where this is most likely.
+For guidance, I have added empty declaration to places where this is most likely. You can remove them, no problem.
 
 
 ### Step 4
