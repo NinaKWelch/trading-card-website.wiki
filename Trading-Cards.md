@@ -60,7 +60,11 @@ Please **do not make any other changes** to the HTML document. If in doubt, just
 
 Before your add any styles, the card will look something like this:
 
+***
+
 ![](http://res.cloudinary.com/ninaw/image/upload/v1516895275/wiki_cards_4_k1puvr.png)
+
+***
 
 If you adjust the size of your browser window, you will notice that the size of the card will change too. 
 
