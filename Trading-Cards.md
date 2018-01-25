@@ -74,7 +74,7 @@ When you are ready to start, scroll down to the part of the document with `#card
 
 IMPORTANT: **Do not add or remove any selectors**. 
 If you have nothing to add, just leave the declaration block empty. 
-If you think there is a special case and you really need to add a selector, post about it in the [forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110/9) and we can have look at the options.
+If you think there is a special case and you really need to add a selector, post about it in the [forum](https://discussions.udacity.com/t/paw-prints-paw-prints-animal-trading-card-project-for-everyone-to-take-part-in-paw-prints-paw-prints/523110) and we can have look at the options.
 
 ```
 #card-100.card {
