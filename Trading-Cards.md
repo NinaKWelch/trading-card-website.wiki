@@ -14,7 +14,7 @@ NOTE! If you are kindly doing someone else's card, first reply to their post in 
 
 ### Step 1
 
-Access the card template form [Codepen](https://getbootstrap.com/docs/4.0/components/card/) or [Github](https://github.com/NinaKWelch/trading-card-template) and Fork it. The template contains HTML & CSS documents.
+Access the card template form [Codepen](https://codepen.io/NinaW/pen/VyVexg) or [Github](https://github.com/NinaKWelch/trading-card-template) and Fork it. The template contains HTML & CSS documents.
 
 
 ### Step 2
