@@ -1,0 +1,19 @@
+## Prerequisites
+
+- NodeJS
+- npm
+- [GulpJS](https://gulpjs.com/)
+
+## Template
+
+- [Startbootstrap Bare](https://github.com/BlackrockDigital/startbootstrap-bare)
+
+1. Run `npm install startbootstrap-bare` to get the template flies
+
+2. User the contents of _startbootstrap-bare_ folder as the basis for the project
+
+3. Navigate to the project root folder and run `npm install` to install dependencies
+
+4. Run `npm outdated` to see if all dependencies are up to date and update or upgrade if necessary
+
+5. Run `npm start` to view the template
