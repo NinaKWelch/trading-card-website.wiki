@@ -16,5 +16,5 @@
 
 4. Run `npm outdated` to see if all dependencies are up to date and update or upgrade if necessary
 
-5. Run `python -m SimpleHTTPServer 8080` (for Python versions 2x) to view the template at localhost.8080
+5. Run `python -m SimpleHTTPServer 8080` (for Python versions 2x) to view the template at localhost:8080
 
