@@ -18,3 +18,9 @@
 
 5. Run `python -m SimpleHTTPServer 8080` (for Python versions 2x) to view the template at localhost:8080
 
+## Tools
+
+- [HTML Validator / Linter](https://www.freeformatter.com/html-validator.html)
+- [Prettify HTML](https://www.browserling.com/tools/html-prettify)
+
+
