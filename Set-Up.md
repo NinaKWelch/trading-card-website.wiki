@@ -28,6 +28,10 @@
 - [Link Checker](https://validator.w3.org/checklink)
 - [Unicorn](https://validator.w3.org/unicorn/)
 - [Web Platform Tests](https://web-platform-tests.org/)
+- [JSHint](https://jshint.com/)
 
 ## GitHub Pages
 
+## Links
+
+- [Developer Tools](https://w3c.github.io/developers/tools/#tools)
