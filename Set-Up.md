@@ -20,7 +20,10 @@
 
 ## Tools
 
-- [HTML Validator / Linter](https://www.freeformatter.com/html-validator.html)
+- [W3C Markup Validator](https://validator.w3.org/)
 - [Prettify HTML](https://www.browserling.com/tools/html-prettify)
+- [W3C CSS Validator](https://jigsaw.w3.org/css-validator)
+- [Autoprefixer](https://autoprefixer.github.io/)
 
+## GitHub Pages
 
