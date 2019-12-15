@@ -24,6 +24,10 @@
 - [Prettify HTML](https://www.browserling.com/tools/html-prettify)
 - [W3C CSS Validator](https://jigsaw.w3.org/css-validator)
 - [Autoprefixer](https://autoprefixer.github.io/)
+- [Prettify CSS](https://www.browserling.com/tools/css-prettify)
+- [Link Checker](https://validator.w3.org/checklink)
+- [Unicorn](https://validator.w3.org/unicorn/)
+- [Web Platform Tests](https://web-platform-tests.org/)
 
 ## GitHub Pages
 
