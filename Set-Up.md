@@ -38,6 +38,8 @@ Create a pull request to update gh-pages branch.
 
 - [Workbox](https://developers.google.com/web/tools/workbox/guides/get-started)
 
+When updates are made to pre-cached files, go to github folder and run the [inject manifest command](https://developers.google.com/web/tools/workbox/guides/precache-files/cli)
+
 ## Links
 
 - [Developer Tools](https://w3c.github.io/developers/tools/#tools)
