@@ -38,7 +38,14 @@ Create a pull request to update gh-pages branch.
 
 - [Workbox](https://developers.google.com/web/tools/workbox/guides/get-started)
 
-When updates are made to pre-cached files, go to github folder and run the [inject manifest command](https://developers.google.com/web/tools/workbox/guides/precache-files/cli)
+When updates are made to pre-cached files, go to github folder and run the [inject manifest command](https://developers.google.com/web/tools/workbox/guides/precache-files/cli).
+
+## To Do
+
+- include images that only load with http in img folder and update service worker
+- Find a way to use [progressive loading](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Loading) for images - [lozad](https://github.com/ApoorvSaxena/lozad.js) is an option
+- It may be better to save images to img file instead of external links
+- Read [rendering performance](https://developers.google.com/web/fundamentals/performance/rendering/)
 
 ## Links
 
