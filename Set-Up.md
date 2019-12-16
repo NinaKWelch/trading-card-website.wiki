@@ -32,7 +32,7 @@
 
 ## GitHub Pages
 
-Create a pull reguest to update pages
+Create a pull request to update gh-pages branch.
 
 ## Service Worker
 
