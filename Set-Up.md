@@ -32,6 +32,12 @@
 
 ## GitHub Pages
 
+Create a pull reguest to update pages
+
+## Service Worker
+
+- [Workbox](https://developers.google.com/web/tools/workbox/guides/get-started)
+
 ## Links
 
 - [Developer Tools](https://w3c.github.io/developers/tools/#tools)
